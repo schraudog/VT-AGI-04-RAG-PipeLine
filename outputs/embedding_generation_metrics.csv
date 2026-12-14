@@ -1,0 +1,17 @@
+Metric,Value
+Embedding Model,text-embedding-3-small
+Dataset Hash,e5e88fc78f73758bc0d7132900b2382b13c20760b71bc5234f4f1fb2c48526bd
+Total Embeddings,834
+Vector Dimensions,1536
+Total Vector Components,1281024
+Matrix Size MiB,4.8867
+Batch Size,50
+Total Batches,17
+Successful API Batches,17
+API Tokens Used,167752
+Estimated Tokens,167752
+Token Count Variance,0
+Estimated Cost USD,0.00335504
+Elapsed Time Seconds,9.8712
+Embeddings Per Second,84.49
+Tokens Per Second,16994.01

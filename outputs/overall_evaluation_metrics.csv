@@ -1,0 +1,16 @@
+Metric,Value
+Total Questions,6.0
+Top-1 Source Accuracy (%),100.0
+Top-3 Source Presence (%),100.0
+Citation ID Validity (%),100.0
+Abstention Accuracy (%),100.0
+Out-of-Scope Rejection (%),100.0
+Average In-Scope Similarity,0.6374670147895813
+Average Out-of-Scope Similarity,0.1801249384880066
+Average Retrieval Seconds,0.8176561486713277
+Average Generation Seconds,2.643193716163902
+Average Processing Seconds,3.46084986483523
+Median Processing Seconds,2.826630694558844
+Total Evaluation Tokens,5676.0
+Estimated Evaluation Cost USD,0.00292596
+Average Query Cost USD,0.00048766

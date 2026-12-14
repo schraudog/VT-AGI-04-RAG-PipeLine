@@ -1,0 +1,116 @@
+{
+  "evaluation_hash": "f30ab6c8cdf7da78d5ca1673d7ff80266432129a574d519e12c3545095b6897b",
+  "evaluation_config": {
+    "question": "How does NIST define confabulation in generative AI?",
+    "dataset_hash": "e5e88fc78f73758bc0d7132900b2382b13c20760b71bc5234f4f1fb2c48526bd",
+    "embedding_model": "text-embedding-3-small",
+    "chat_model": "gpt-4.1-mini",
+    "top_k": 3,
+    "temperature": 0.0,
+    "prompt_version": "1.0"
+  },
+  "test": {
+    "test_id": "Q3",
+    "category": "Generative AI risk",
+    "question": "How does NIST define confabulation in generative AI?",
+    "expected_sources": [
+      "NIST.AI.600-1.pdf"
+    ],
+    "expected_concepts": [
+      "false",
+      "erroneous",
+      "confidently"
+    ],
+    "expected_abstention": false
+  },
+  "retrieval": {
+    "question": "How does NIST define confabulation in generative AI?",
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "CHUNK_00645",
+        "similarity": 0.7422472834587097,
+        "filename": "NIST.AI.600-1.pdf",
+        "pdf_page": 10,
+        "published_page": "10",
+        "content": "6 \n2.2. Confabulation \n“Confabulation” refers to a phenomenon in which GAI systems generate and conﬁdently present \nerroneous or false content in response to prompts. Confabulations also include generated outputs that \ndiverge from the prompts or other input or that contradict previously generated statements in the same \ncontext. These phenomena are colloquially also referred to as “hallucinations” or “fabrications.” \nConfabulations can occur across GAI outputs and contexts.9,10 Confabulations are a natural result of the \nway generative models are designed: they generate outputs that approximate the statistical distribution \nof their training data; for example, LLMs predict the next token or word in a sentence or phrase. While \nsuch statistical prediction can produce factually accurate and consistent outputs, it can also produce \noutputs that are factually inaccurate or internally inconsistent. This dynamic is particularly relevant when",
+        "index_position": 644
+      },
+      {
+        "rank": 2,
+        "chunk_id": "CHUNK_00648",
+        "similarity": 0.6436233520507812,
+        "filename": "NIST.AI.600-1.pdf",
+        "pdf_page": 10,
+        "published_page": "10",
+        "content": "confabulations. \nTrustworthy AI Characteristics: Fair with Harmful Bias Managed, Safe, Valid and Reliable, Explainable \nand Interpretable \n2.3. Dangerous, Violent, or Hateful Content \nGAI systems can produce content that is inciting, radicalizing, or threatening, or that gloriﬁes violence, \nwith greater ease and scale than other technologies. LLMs have been reported to generate dangerous or \nviolent recommendations, and some models have generated actionable instructions for dangerous or \n \n \n9 Confabulations of falsehoods are most commonly a problem for text-based outputs; for audio, image, or video \ncontent, creative generation of non-factual content can be a desired behavior. \n10 For example, legal confabulations have been shown to be pervasive in current state-of-the-art LLMs. See also, \ne.g.,",
+        "index_position": 647
+      },
+      {
+        "rank": 3,
+        "chunk_id": "CHUNK_00646",
+        "similarity": 0.5709019899368286,
+        "filename": "NIST.AI.600-1.pdf",
+        "pdf_page": 10,
+        "published_page": "10",
+        "content": "outputs that are factually inaccurate or internally inconsistent. This dynamic is particularly relevant when \nit comes to open-ended prompts for long-form responses and in domains which require highly \ncontextual and/or domain expertise. \nRisks from confabulations may arise when users believe false content – often due to the conﬁdent nature \nof the response – leading users to act upon or promote the false information. This poses a challenge for \nmany real-world applications, such as in healthcare, where a confabulated summary of patient \ninformation reports could cause doctors to make incorrect diagnoses and/or recommend the wrong \ntreatments. Risks of confabulated content may be especially important to monitor when integrating GAI \ninto applications involving consequential decision making. \nGAI outputs may also include confabulated logic or citations that purport to justify or explain the",
+        "index_position": 645
+      }
+    ],
+    "tokens_used": 13,
+    "estimated_cost_usd": 2.6e-07,
+    "embedding_time_seconds": 0.5084128309972584,
+    "search_time_seconds": 0.0014881870010867715,
+    "total_time_seconds": 0.5099675009259954
+  },
+  "generation": {
+    "question": "How does NIST define confabulation in generative AI?",
+    "answer": "NIST defines confabulation in generative AI as a phenomenon where generative AI (GAI) systems generate and confidently present erroneous or false content in response to prompts. Confabulations also include outputs that diverge from the prompts or other input or contradict previously generated statements in the same context. This phenomenon is also colloquially referred to as \"hallucinations\" or \"fabrications.\" Confabulations arise naturally from the design of generative models, which generate outputs by approximating the statistical distribution of their training data, such as predicting the next token or word in a sentence. While this can produce factually accurate outputs, it can also produce factually inaccurate or internally inconsistent outputs, especially in open-ended prompts or domains requiring high contextual or domain expertise. The risks include users believing false content due to the confident nature of the response, potentially leading to harmful real-world consequences, such as incorrect medical diagnoses or treatment recommendations [CHUNK_00645, CHUNK_00646].",
+    "model": "gpt-4.1-mini-2025-04-14",
+    "cited_sources": [
+      {
+        "chunk_id": "CHUNK_00645",
+        "filename": "NIST.AI.600-1.pdf",
+        "pdf_page": 10,
+        "published_page": "10"
+      },
+      {
+        "chunk_id": "CHUNK_00646",
+        "filename": "NIST.AI.600-1.pdf",
+        "pdf_page": 10,
+        "published_page": "10"
+      }
+    ],
+    "citation_ids_valid": true,
+    "invalid_citations": [],
+    "insufficient_information": false,
+    "input_tokens": 959,
+    "output_tokens": 200,
+    "total_tokens": 1159,
+    "generation_time_seconds": 3.2537362900329754
+  },
+  "summary": {
+    "Test ID": "Q3",
+    "Category": "Generative AI risk",
+    "Execution": "New API request",
+    "Question": "How does NIST define confabulation in generative AI?",
+    "Top Source": "NIST.AI.600-1.pdf",
+    "Top Chunk": "CHUNK_00645",
+    "Top Similarity": 0.7422472834587097,
+    "Top 1 Source Match": true,
+    "Top 3 Source Match": true,
+    "Citation IDs Valid": true,
+    "Expected Abstention": false,
+    "Actual Abstention": false,
+    "Abstention Correct": true,
+    "Embedding Tokens": 13,
+    "GPT Input Tokens": 959,
+    "GPT Output Tokens": 200,
+    "Total Tokens": 1172,
+    "Retrieval Seconds": 0.5099675009259954,
+    "Generation Seconds": 3.2537362900329754,
+    "Total Seconds": 3.763703790958971,
+    "Estimated Cost USD": 0.0007038599999999999,
+    "Answer": "NIST defines confabulation in generative AI as a phenomenon where generative AI (GAI) systems generate and confidently present erroneous or false content in response to prompts. Confabulations also include outputs that diverge from the prompts or other input or contradict previously generated statements in the same context. This phenomenon is also colloquially referred to as \"hallucinations\" or \"fabrications.\" Confabulations arise naturally from the design of generative models, which generate outputs by approximating the statistical distribution of their training data, such as predicting the next token or word in a sentence. While this can produce factually accurate outputs, it can also produce factually inaccurate or internally inconsistent outputs, especially in open-ended prompts or domains requiring high contextual or domain expertise. The risks include users believing false content due to the confident nature of the response, potentially leading to harmful real-world consequences, such as incorrect medical diagnoses or treatment recommendations [CHUNK_00645, CHUNK_00646]."
+  }
+}

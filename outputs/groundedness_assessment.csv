@@ -1,0 +1,7 @@
+Test ID,Answer Assessment,Groundedness,Review Notes
+Q1,Correct,Fully Supported,All four AI RMF functions and supporting explanations are established by the cited passage.
+Q2,Correct,Fully Supported,The definition of unsupervised learning and clustering example are supported by the source.
+Q3,Correct,Fully Supported,"The definition, causes, potential consequences, and examples of confabulation are supported across two retrieved passages."
+Q4,Correct primary answer,Partially Supported,The primary answer is supported. The additional classification of self-supervised learning is not explicitly established by the cited text.
+Q5,Substantially correct,Partially Supported,The comparison and examples are substantially correct. The labeled training data requirement is not explicitly stated in the cited passages.
+Q6,Correct abstention,Appropriate Abstention,"The retrieved passages contained insufficient information, and the system appropriately declined to generate an unsupported answer."

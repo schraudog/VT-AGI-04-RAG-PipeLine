@@ -1,0 +1,109 @@
+{
+  "evaluation_hash": "b1f96d7ae4a11b0ff622a832f9078665faa0411128f5fa8aa521e3ec60e9667c",
+  "evaluation_config": {
+    "question": "What is unsupervised learning?",
+    "dataset_hash": "e5e88fc78f73758bc0d7132900b2382b13c20760b71bc5234f4f1fb2c48526bd",
+    "embedding_model": "text-embedding-3-small",
+    "chat_model": "gpt-4.1-mini",
+    "top_k": 3,
+    "temperature": 0.0,
+    "prompt_version": "1.0"
+  },
+  "test": {
+    "test_id": "Q2",
+    "category": "Technical definition",
+    "question": "What is unsupervised learning?",
+    "expected_sources": [
+      "NIST.AI.100-2e2025.pdf"
+    ],
+    "expected_concepts": [
+      "unlabeled data",
+      "patterns"
+    ],
+    "expected_abstention": false
+  },
+  "retrieval": {
+    "question": "What is unsupervised learning?",
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "CHUNK_00616",
+        "similarity": 0.5634229183197021,
+        "filename": "NIST.AI.100-2e2025.pdf",
+        "pdf_page": 127,
+        "published_page": "114",
+        "content": "March 2025 \nunsupervised learning A type of machine learning in which a model learns based on patterns in unlabeled data, such as learning a function to cluster or group data points. \n5 \n114",
+        "index_position": 615
+      },
+      {
+        "rank": 2,
+        "chunk_id": "CHUNK_00193",
+        "similarity": 0.5397568941116333,
+        "filename": "NIST.AI.100-2e2025.pdf",
+        "pdf_page": 18,
+        "published_page": "5",
+        "content": "before the model is deployed in the real world. Common supervised learning techniques \ninclude CLASSIFICATION in which the predicted labels or classes are discrete and REGRESSION \nin which the predicted labels or response variables are continuous. \nOther learning paradigms in the ML literature include UNSUPERVISED LEARNING, which trains \nmodels using unlabeled data at training time; SEMI-SUPERVISED LEARNING in which a small \nset of examples have labels, while the majority of samples are unlabeled; REINFORCEMENT \nLEARNING in which an agent interacts with an environment and learns an optimal policy \nto maximize its reward; FEDERATED LEARNING in which a set of clients jointly train an ML \nmodel by communicating with a server that performs an aggregation of model updates; \nand ENSEMBLE LEARNING, which is an approach that seeks better predictive performance by \ncombining the predictions from multiple models.",
+        "index_position": 192
+      },
+      {
+        "rank": 3,
+        "chunk_id": "CHUNK_00611",
+        "similarity": 0.48362302780151367,
+        "filename": "NIST.AI.100-2e2025.pdf",
+        "pdf_page": 125,
+        "published_page": "112",
+        "content": "data) and to require models to capture essential features or relationships within \nthe data to solve them. For example, a common self-supervised learning task is \nproviding a model with partial data with the task to accurately generate the remainder. 109, 111 \nsemi-supervised learning A type of machine learning in which a small number of training \nsamples are labeled, while the majority are unlabeled. 5 \nshadow model A model that imitates the behavior of the target model. The training datasets \nand the truth about membership in these datasets are known for these models. \n112",
+        "index_position": 610
+      }
+    ],
+    "tokens_used": 7,
+    "estimated_cost_usd": 1.4e-07,
+    "embedding_time_seconds": 1.6393029619939625,
+    "search_time_seconds": 0.0007483590161427855,
+    "total_time_seconds": 1.6401148040313274
+  },
+  "generation": {
+    "question": "What is unsupervised learning?",
+    "answer": "Unsupervised learning is a type of machine learning in which a model learns based on patterns in unlabeled data. An example of this is learning a function to cluster or group data points without labeled responses or categories provided during training [CHUNK_00616].",
+    "model": "gpt-4.1-mini-2025-04-14",
+    "cited_sources": [
+      {
+        "chunk_id": "CHUNK_00616",
+        "filename": "NIST.AI.100-2e2025.pdf",
+        "pdf_page": 127,
+        "published_page": "114"
+      }
+    ],
+    "citation_ids_valid": true,
+    "invalid_citations": [],
+    "insufficient_information": false,
+    "input_tokens": 760,
+    "output_tokens": 53,
+    "total_tokens": 813,
+    "generation_time_seconds": 1.4340187479974702
+  },
+  "summary": {
+    "Test ID": "Q2",
+    "Category": "Technical definition",
+    "Execution": "New API request",
+    "Question": "What is unsupervised learning?",
+    "Top Source": "NIST.AI.100-2e2025.pdf",
+    "Top Chunk": "CHUNK_00616",
+    "Top Similarity": 0.5634229183197021,
+    "Top 1 Source Match": true,
+    "Top 3 Source Match": true,
+    "Citation IDs Valid": true,
+    "Expected Abstention": false,
+    "Actual Abstention": false,
+    "Abstention Correct": true,
+    "Embedding Tokens": 7,
+    "GPT Input Tokens": 760,
+    "GPT Output Tokens": 53,
+    "Total Tokens": 820,
+    "Retrieval Seconds": 1.6401148040313274,
+    "Generation Seconds": 1.4340187479974702,
+    "Total Seconds": 3.0741335520287976,
+    "Estimated Cost USD": 0.00038894,
+    "Answer": "Unsupervised learning is a type of machine learning in which a model learns based on patterns in unlabeled data. An example of this is learning a function to cluster or group data points without labeled responses or categories provided during training [CHUNK_00616]."
+  }
+}

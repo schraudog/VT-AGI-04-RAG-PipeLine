@@ -1,0 +1,63 @@
+{
+  "retrieval": {
+    "question": "What are the four core functions of the NIST AI Risk Management Framework?",
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "CHUNK_00017",
+        "similarity": 0.7718225717544556,
+        "filename": "NIST.AI.100-1.pdf",
+        "pdf_page": 8,
+        "published_page": "3",
+        "content": "valid and reliable, safe, secure and resilient, accountable and transparent, explainable and\ninterpretable, privacy enhanced, and fair with their harmful biases managed.\nPart 2 comprises the “Core” of the Framework. It describes four specific functions to help\norganizations address the risks of AI systems in practice. These functions – GOVERN,\nMAP, MEASURE, and MANAGE – are broken down further into categories and subcategories. While GOVERN applies to all stages of organizations’ AI risk management processes and procedures, the MAP, MEASURE, and MANAGE functions can be applied in AI\nsystem-specific contexts and at specific stages of the AI lifecycle.\nAdditional resources related to the Framework are included in the AI RMF Playbook,\nwhich is available via the NIST AI RMF website:\nhttps://www.nist.gov/itl/ai-risk-management-framework.",
+        "index_position": 16
+      },
+      {
+        "rank": 2,
+        "chunk_id": "CHUNK_00001",
+        "similarity": 0.7344193458557129,
+        "filename": "NIST.AI.100-1.pdf",
+        "pdf_page": 1,
+        "published_page": "1",
+        "content": "NIST AI 100-1\nArtificial Intelligence Risk Management\nFramework (AI RMF 1.0)",
+        "index_position": 0
+      },
+      {
+        "rank": 3,
+        "chunk_id": "CHUNK_00002",
+        "similarity": 0.7154334783554077,
+        "filename": "NIST.AI.100-1.pdf",
+        "pdf_page": 2,
+        "published_page": "1",
+        "content": "NIST AI 100-1\nArtificial Intelligence Risk Management\nFramework (AI RMF 1.0)\nThis publication is available free of charge from:\nhttps://doi.org/10.6028/NIST.AI.100-1\nJanuary 2023\nU.S. Department of Commerce\nGina M. Raimondo, Secretary\nNational Institute of Standards and Technology\nLaurie E. Locascio, NIST Director and Under Secretary of Commerce for Standards and Technology",
+        "index_position": 1
+      }
+    ],
+    "tokens_used": 15,
+    "estimated_cost_usd": 3.0000000000000004e-07,
+    "embedding_time_seconds": 1.0993805279722437,
+    "search_time_seconds": 0.0007913759909570217,
+    "total_time_seconds": 1.1002381179714575
+  },
+  "generation": {
+    "question": "What are the four core functions of the NIST AI Risk Management Framework?",
+    "answer": "The four core functions of the NIST AI Risk Management Framework are:\n\n1. GOVERN\n2. MAP\n3. MEASURE\n4. MANAGE\n\nThese functions help organizations address the risks of AI systems in practice. GOVERN applies to all stages of organizations’ AI risk management processes and procedures, while MAP, MEASURE, and MANAGE can be applied in AI system-specific contexts and at specific stages of the AI lifecycle [CHUNK_00017].",
+    "model": "gpt-4.1-mini-2025-04-14",
+    "cited_sources": [
+      {
+        "chunk_id": "CHUNK_00017",
+        "filename": "NIST.AI.100-1.pdf",
+        "pdf_page": 8,
+        "published_page": "3"
+      }
+    ],
+    "citation_ids_valid": true,
+    "invalid_citations": [],
+    "insufficient_information": false,
+    "input_tokens": 693,
+    "output_tokens": 93,
+    "total_tokens": 786,
+    "generation_time_seconds": 7.181062113959342
+  },
+  "combined_stage_time_seconds": 8.2813002319308
+}

@@ -1,0 +1,29 @@
+Rank,Reference Chunk,Matching Chunk,Similarity,Filename,PDF Page,Preview
+1,CHUNK_00616,CHUNK_00193,0.5747923851013184,NIST.AI.100-2e2025.pdf,18,"before the model is deployed in the real world. Common supervised learning techniques 
+include CLASSIFICATION in which the predicted labels or classes are discrete and REGRESSION 
+in which the predicted labels or response variables are continuous. 
+Other learning paradigms in the ML literature include UNSUPERVISED LEARNING, which trains 
+models using unlabeled data at training time; SEMI-SUPERVISE"
+2,CHUNK_00616,CHUNK_00192,0.5721423029899597,NIST.AI.100-2e2025.pdf,18,"March 2025 
+3) attacker capabilities, and 4) attacker knowledge of the learning process. Several adversarial attack classification frameworks have been introduced in prior works [42, 358], and 
+the goal here is to create a standard terminology for adversarial attacks on ML that unifies 
+existing work. 
+2.1.1. Stages of Learning 
+Predictive machine learning involves a TRAINING STAGE in which a mode"
+3,CHUNK_00616,CHUNK_00598,0.5455839037895203,NIST.AI.100-2e2025.pdf,122,"March 2025 
+federated learning A type of machine learning in which a model is trained in a decentral-
+ized fashion using multiple data sources without pooling or combining the data in 
+any centralized location. Federated learning allows entities or devices to collaboratively train a global model by exchanging model updates without directly sharing 
+the data that each entity controls. 5, 31 
+feedfo"
+4,CHUNK_00616,CHUNK_00603,0.510440468788147,NIST.AI.100-2e2025.pdf,123,"the training labels. 20 
+label limit A capability with which an attacker does not control the labels of training samples in supervised learning. 8 
+logistic regression A type of linear classifier that predicts the probability of an observation 
+being part of a class. 5 
+M 
+machine unlearning A technique that involves selectively removing the influences of specific training data points from a train"
+5,CHUNK_00616,CHUNK_00611,0.5073146820068359,NIST.AI.100-2e2025.pdf,125,"data) and to require models to capture essential features or relationships within 
+the data to solve them. For example, a common self-supervised learning task is 
+providing a model with partial data with the task to accurately generate the remainder. 109, 111 
+semi-supervised learning A type of machine learning in which a small number of training 
+samples are labeled, while the majority are unlabe"

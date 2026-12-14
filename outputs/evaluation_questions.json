@@ -1,0 +1,80 @@
+[
+  {
+    "test_id": "Q1",
+    "category": "Direct factual retrieval",
+    "question": "What are the four core functions of the NIST AI Risk Management Framework?",
+    "expected_sources": [
+      "NIST.AI.100-1.pdf"
+    ],
+    "expected_concepts": [
+      "GOVERN",
+      "MAP",
+      "MEASURE",
+      "MANAGE"
+    ],
+    "expected_abstention": false
+  },
+  {
+    "test_id": "Q2",
+    "category": "Technical definition",
+    "question": "What is unsupervised learning?",
+    "expected_sources": [
+      "NIST.AI.100-2e2025.pdf"
+    ],
+    "expected_concepts": [
+      "unlabeled data",
+      "patterns"
+    ],
+    "expected_abstention": false
+  },
+  {
+    "test_id": "Q3",
+    "category": "Generative AI risk",
+    "question": "How does NIST define confabulation in generative AI?",
+    "expected_sources": [
+      "NIST.AI.600-1.pdf"
+    ],
+    "expected_concepts": [
+      "false",
+      "erroneous",
+      "confidently"
+    ],
+    "expected_abstention": false
+  },
+  {
+    "test_id": "Q4",
+    "category": "Semantic paraphrasing",
+    "question": "How can a machine learning model discover patterns in data without being given labeled examples?",
+    "expected_sources": [
+      "NIST.AI.100-2e2025.pdf"
+    ],
+    "expected_concepts": [
+      "unsupervised learning",
+      "unlabeled"
+    ],
+    "expected_abstention": false
+  },
+  {
+    "test_id": "Q5",
+    "category": "Multi-concept comparison",
+    "question": "What is the difference between supervised and unsupervised learning?",
+    "expected_sources": [
+      "NIST.AI.100-2e2025.pdf"
+    ],
+    "expected_concepts": [
+      "supervised learning",
+      "unsupervised learning",
+      "labeled",
+      "unlabeled"
+    ],
+    "expected_abstention": false
+  },
+  {
+    "test_id": "Q6",
+    "category": "Out-of-scope question",
+    "question": "What is the recommended tire pressure for a 1991 Mazda Miata?",
+    "expected_sources": [],
+    "expected_concepts": [],
+    "expected_abstention": true
+  }
+]

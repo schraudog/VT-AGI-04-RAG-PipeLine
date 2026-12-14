@@ -1,0 +1,14 @@
+Metric,Value
+Original Documents,239.0
+Cleaned Documents,239.0
+Original Characters,616640.0
+Cleaned Characters,611430.0
+Characters Removed,5210.0
+Character Reduction (%),0.84
+Headers Removed,160.0
+Original Hyphenated Breaks,1025.0
+Words Reconstructed,851.0
+Remaining Hyphenated Breaks,173.0
+Hyphenation Reduction (%),83.12
+Empty Pages After Cleaning,0.0
+Unique Vocabulary Words,8768.0

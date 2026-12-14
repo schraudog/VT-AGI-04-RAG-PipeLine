@@ -1,0 +1,117 @@
+{
+  "evaluation_hash": "c27cc0809d099253b01604144107c321c7bc2be90a1bdc976f06710b1630b59c",
+  "evaluation_config": {
+    "question": "What is the difference between supervised and unsupervised learning?",
+    "dataset_hash": "e5e88fc78f73758bc0d7132900b2382b13c20760b71bc5234f4f1fb2c48526bd",
+    "embedding_model": "text-embedding-3-small",
+    "chat_model": "gpt-4.1-mini",
+    "top_k": 3,
+    "temperature": 0.0,
+    "prompt_version": "1.0"
+  },
+  "test": {
+    "test_id": "Q5",
+    "category": "Multi-concept comparison",
+    "question": "What is the difference between supervised and unsupervised learning?",
+    "expected_sources": [
+      "NIST.AI.100-2e2025.pdf"
+    ],
+    "expected_concepts": [
+      "supervised learning",
+      "unsupervised learning",
+      "labeled",
+      "unlabeled"
+    ],
+    "expected_abstention": false
+  },
+  "retrieval": {
+    "question": "What is the difference between supervised and unsupervised learning?",
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "CHUNK_00193",
+        "similarity": 0.555889368057251,
+        "filename": "NIST.AI.100-2e2025.pdf",
+        "pdf_page": 18,
+        "published_page": "5",
+        "content": "before the model is deployed in the real world. Common supervised learning techniques \ninclude CLASSIFICATION in which the predicted labels or classes are discrete and REGRESSION \nin which the predicted labels or response variables are continuous. \nOther learning paradigms in the ML literature include UNSUPERVISED LEARNING, which trains \nmodels using unlabeled data at training time; SEMI-SUPERVISED LEARNING in which a small \nset of examples have labels, while the majority of samples are unlabeled; REINFORCEMENT \nLEARNING in which an agent interacts with an environment and learns an optimal policy \nto maximize its reward; FEDERATED LEARNING in which a set of clients jointly train an ML \nmodel by communicating with a server that performs an aggregation of model updates; \nand ENSEMBLE LEARNING, which is an approach that seeks better predictive performance by \ncombining the predictions from multiple models.",
+        "index_position": 192
+      },
+      {
+        "rank": 2,
+        "chunk_id": "CHUNK_00611",
+        "similarity": 0.49853602051734924,
+        "filename": "NIST.AI.100-2e2025.pdf",
+        "pdf_page": 125,
+        "published_page": "112",
+        "content": "data) and to require models to capture essential features or relationships within \nthe data to solve them. For example, a common self-supervised learning task is \nproviding a model with partial data with the task to accurately generate the remainder. 109, 111 \nsemi-supervised learning A type of machine learning in which a small number of training \nsamples are labeled, while the majority are unlabeled. 5 \nshadow model A model that imitates the behavior of the target model. The training datasets \nand the truth about membership in these datasets are known for these models. \n112",
+        "index_position": 610
+      },
+      {
+        "rank": 3,
+        "chunk_id": "CHUNK_00616",
+        "similarity": 0.4857616424560547,
+        "filename": "NIST.AI.100-2e2025.pdf",
+        "pdf_page": 127,
+        "published_page": "114",
+        "content": "March 2025 \nunsupervised learning A type of machine learning in which a model learns based on patterns in unlabeled data, such as learning a function to cluster or group data points. \n5 \n114",
+        "index_position": 615
+      }
+    ],
+    "tokens_used": 12,
+    "estimated_cost_usd": 2.4000000000000003e-07,
+    "embedding_time_seconds": 0.3047169930068776,
+    "search_time_seconds": 0.0005201229359954596,
+    "total_time_seconds": 0.30528073699679226
+  },
+  "generation": {
+    "question": "What is the difference between supervised and unsupervised learning?",
+    "answer": "The difference between supervised and unsupervised learning is:\n\n1. Supervised learning trains models using labeled data, where the predicted labels or classes are known. Common supervised learning techniques include classification (discrete labels) and regression (continuous labels) [CHUNK_00193].\n\n2. Unsupervised learning trains models using unlabeled data, where the model learns based on patterns in the data without labeled responses. An example is learning a function to cluster or group data points [CHUNK_00193, CHUNK_00616].",
+    "model": "gpt-4.1-mini-2025-04-14",
+    "cited_sources": [
+      {
+        "chunk_id": "CHUNK_00193",
+        "filename": "NIST.AI.100-2e2025.pdf",
+        "pdf_page": 18,
+        "published_page": "5"
+      },
+      {
+        "chunk_id": "CHUNK_00616",
+        "filename": "NIST.AI.100-2e2025.pdf",
+        "pdf_page": 127,
+        "published_page": "114"
+      }
+    ],
+    "citation_ids_valid": true,
+    "invalid_citations": [],
+    "insufficient_information": false,
+    "input_tokens": 765,
+    "output_tokens": 108,
+    "total_tokens": 873,
+    "generation_time_seconds": 1.7406674639787525
+  },
+  "summary": {
+    "Test ID": "Q5",
+    "Category": "Multi-concept comparison",
+    "Execution": "New API request",
+    "Question": "What is the difference between supervised and unsupervised learning?",
+    "Top Source": "NIST.AI.100-2e2025.pdf",
+    "Top Chunk": "CHUNK_00193",
+    "Top Similarity": 0.555889368057251,
+    "Top 1 Source Match": true,
+    "Top 3 Source Match": true,
+    "Citation IDs Valid": true,
+    "Expected Abstention": false,
+    "Actual Abstention": false,
+    "Abstention Correct": true,
+    "Embedding Tokens": 12,
+    "GPT Input Tokens": 765,
+    "GPT Output Tokens": 108,
+    "Total Tokens": 885,
+    "Retrieval Seconds": 0.30528073699679226,
+    "Generation Seconds": 1.7406674639787525,
+    "Total Seconds": 2.0459482009755448,
+    "Estimated Cost USD": 0.00047904,
+    "Answer": "The difference between supervised and unsupervised learning is:\n\n1. Supervised learning trains models using labeled data, where the predicted labels or classes are known. Common supervised learning techniques include classification (discrete labels) and regression (continuous labels) [CHUNK_00193].\n\n2. Unsupervised learning trains models using unlabeled data, where the model learns based on patterns in the data without labeled responses. An example is learning a function to cluster or group data points [CHUNK_00193, CHUNK_00616]."
+  }
+}

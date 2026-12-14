@@ -1,0 +1,115 @@
+{
+  "evaluation_hash": "85815af2b4aedab44f6e07252a78b6d19a94a4597c72549397721cf904fcc24e",
+  "evaluation_config": {
+    "question": "How can a machine learning model discover patterns in data without being given labeled examples?",
+    "dataset_hash": "e5e88fc78f73758bc0d7132900b2382b13c20760b71bc5234f4f1fb2c48526bd",
+    "embedding_model": "text-embedding-3-small",
+    "chat_model": "gpt-4.1-mini",
+    "top_k": 3,
+    "temperature": 0.0,
+    "prompt_version": "1.0"
+  },
+  "test": {
+    "test_id": "Q4",
+    "category": "Semantic paraphrasing",
+    "question": "How can a machine learning model discover patterns in data without being given labeled examples?",
+    "expected_sources": [
+      "NIST.AI.100-2e2025.pdf"
+    ],
+    "expected_concepts": [
+      "unsupervised learning",
+      "unlabeled"
+    ],
+    "expected_abstention": false
+  },
+  "retrieval": {
+    "question": "How can a machine learning model discover patterns in data without being given labeled examples?",
+    "results": [
+      {
+        "rank": 1,
+        "chunk_id": "CHUNK_00193",
+        "similarity": 0.5539529323577881,
+        "filename": "NIST.AI.100-2e2025.pdf",
+        "pdf_page": 18,
+        "published_page": "5",
+        "content": "before the model is deployed in the real world. Common supervised learning techniques \ninclude CLASSIFICATION in which the predicted labels or classes are discrete and REGRESSION \nin which the predicted labels or response variables are continuous. \nOther learning paradigms in the ML literature include UNSUPERVISED LEARNING, which trains \nmodels using unlabeled data at training time; SEMI-SUPERVISED LEARNING in which a small \nset of examples have labels, while the majority of samples are unlabeled; REINFORCEMENT \nLEARNING in which an agent interacts with an environment and learns an optimal policy \nto maximize its reward; FEDERATED LEARNING in which a set of clients jointly train an ML \nmodel by communicating with a server that performs an aggregation of model updates; \nand ENSEMBLE LEARNING, which is an approach that seeks better predictive performance by \ncombining the predictions from multiple models.",
+        "index_position": 192
+      },
+      {
+        "rank": 2,
+        "chunk_id": "CHUNK_00611",
+        "similarity": 0.489371657371521,
+        "filename": "NIST.AI.100-2e2025.pdf",
+        "pdf_page": 125,
+        "published_page": "112",
+        "content": "data) and to require models to capture essential features or relationships within \nthe data to solve them. For example, a common self-supervised learning task is \nproviding a model with partial data with the task to accurately generate the remainder. 109, 111 \nsemi-supervised learning A type of machine learning in which a small number of training \nsamples are labeled, while the majority are unlabeled. 5 \nshadow model A model that imitates the behavior of the target model. The training datasets \nand the truth about membership in these datasets are known for these models. \n112",
+        "index_position": 610
+      },
+      {
+        "rank": 3,
+        "chunk_id": "CHUNK_00309",
+        "similarity": 0.46792617440223694,
+        "filename": "NIST.AI.100-2e2025.pdf",
+        "pdf_page": 46,
+        "published_page": "33",
+        "content": "complement the theoretical analysis of private training algorithms. \nThere are other mitigation techniques against model extraction, such as limiting user queries \nto the model, detecting suspicious queries to the model, or creating more robust architectures to prevent side-channel attacks. However, these techniques can be circumvented \nby motivated and well-resourced attackers and should be used with caution. There are \npractice guides available for securing ML deployments [69, 274]. A completely different approach to potentially mitigating privacy leakage of a user’s data is to perform MACHINE UNLEARNING, a technique that enables a user to request the removal of their data \nfrom a trained ML model. Existing techniques for machine unlearning are either exact \n(i.e., retraining the model from scratch or from a certain checkpoint) [45, 52] or approximate (i.e., updating the model parameters to remove the influence of the unlearned",
+        "index_position": 308
+      }
+    ],
+    "tokens_used": 16,
+    "estimated_cost_usd": 3.2e-07,
+    "embedding_time_seconds": 0.7353640079963952,
+    "search_time_seconds": 0.0004984510596841574,
+    "total_time_seconds": 0.7358958170516416
+  },
+  "generation": {
+    "question": "How can a machine learning model discover patterns in data without being given labeled examples?",
+    "answer": "A machine learning model can discover patterns in data without labeled examples through unsupervised learning. Unsupervised learning trains models using unlabeled data at training time, allowing the model to identify inherent structures or relationships within the data without needing explicit labels or responses [CHUNK_00193]. Additionally, self-supervised learning, a form of unsupervised learning, involves providing a model with partial data and training it to generate the missing parts, which helps the model capture essential features or relationships within the data [CHUNK_00611].",
+    "model": "gpt-4.1-mini-2025-04-14",
+    "cited_sources": [
+      {
+        "chunk_id": "CHUNK_00193",
+        "filename": "NIST.AI.100-2e2025.pdf",
+        "pdf_page": 18,
+        "published_page": "5"
+      },
+      {
+        "chunk_id": "CHUNK_00611",
+        "filename": "NIST.AI.100-2e2025.pdf",
+        "pdf_page": 125,
+        "published_page": "112"
+      }
+    ],
+    "citation_ids_valid": true,
+    "invalid_citations": [],
+    "insufficient_information": false,
+    "input_tokens": 908,
+    "output_tokens": 108,
+    "total_tokens": 1016,
+    "generation_time_seconds": 1.8432320200372487
+  },
+  "summary": {
+    "Test ID": "Q4",
+    "Category": "Semantic paraphrasing",
+    "Execution": "New API request",
+    "Question": "How can a machine learning model discover patterns in data without being given labeled examples?",
+    "Top Source": "NIST.AI.100-2e2025.pdf",
+    "Top Chunk": "CHUNK_00193",
+    "Top Similarity": 0.5539529323577881,
+    "Top 1 Source Match": true,
+    "Top 3 Source Match": true,
+    "Citation IDs Valid": true,
+    "Expected Abstention": false,
+    "Actual Abstention": false,
+    "Abstention Correct": true,
+    "Embedding Tokens": 16,
+    "GPT Input Tokens": 908,
+    "GPT Output Tokens": 108,
+    "Total Tokens": 1032,
+    "Retrieval Seconds": 0.7358958170516416,
+    "Generation Seconds": 1.8432320200372487,
+    "Total Seconds": 2.5791278370888904,
+    "Estimated Cost USD": 0.00053632,
+    "Answer": "A machine learning model can discover patterns in data without labeled examples through unsupervised learning. Unsupervised learning trains models using unlabeled data at training time, allowing the model to identify inherent structures or relationships within the data without needing explicit labels or responses [CHUNK_00193]. Additionally, self-supervised learning, a form of unsupervised learning, involves providing a model with partial data and training it to generate the missing parts, which helps the model capture essential features or relationships within the data [CHUNK_00611]."
+  }
+}
